@@ -35,3 +35,18 @@ jobs:
           key: ${{ runner.os }}-mix-${{ hashFiles('mix.lock') }}
       - run: mix deps.get
       - run: mix precommit
+
+  # The first commands of the README, on a clean machine.
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build -d
+      - name: The API answers
+        run: curl -fsS --retry 30 --retry-delay 2 --retry-all-errors "http://localhost:4000/api/v1/vacancies?q=elixir"
+      - name: The image can open HTTPS sites
+        run: |
+          docker compose exec -T app bin/vacancy_collector rpc \
+            'IO.puts("status #{Req.get!("https://hex.pm").status}")' | grep "status 200"
+      - if: failure()
+        run: docker compose logs
