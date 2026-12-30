@@ -1,0 +1,30 @@
+{
+  "0-legal-notice": "Please link back to the URL found on Remotive.",
+  "job-count": 2,
+  "jobs": [
+    {
+      "id": 101,
+      "url": "https://remotive.com/remote-jobs/software-dev/elixir-engineer-101",
+      "title": "Elixir Engineer",
+      "company_name": "Acme",
+      "category": "Software Development",
+      "tags": ["elixir", "AI/ML"],
+      "job_type": "full_time",
+      "publication_date": "2026-12-17T08:53:56",
+      "candidate_required_location": "Europe",
+      "salary": "$75k - $95k",
+      "description": "<div class=\"h2\">About Us</div>\n<p>We&rsquo;re hiring</p>"
+    },
+    {
+      "id": 102,
+      "url": "https://remotive.com/remote-jobs/writing/writer-102",
+      "title": "Writer",
+      "company_name": "Globex",
+      "tags": [],
+      "publication_date": "2026-12-18T00:00:00",
+      "candidate_required_location": "",
+      "salary": "",
+      "description": ""
+    }
+  ]
+}

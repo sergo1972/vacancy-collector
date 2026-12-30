@@ -1,0 +1,31 @@
+{
+  "apiVersion": "2.4.1",
+  "jobCount": 2,
+  "jobs": [
+    {
+      "id": 401,
+      "url": "https://jobicy.com/jobs/401-data-engineer",
+      "jobTitle": "Data Engineer",
+      "companyName": "Acme",
+      "jobIndustry": ["Data Science &amp; Analytics"],
+      "jobType": ["Full-Time"],
+      "jobGeo": "Germany",
+      "jobExcerpt": "Short text",
+      "jobDescription": "<p>Full <b>text</b></p>",
+      "pubDate": "2026-12-30T00:27:03+00:00",
+      "salaryMin": 96000,
+      "salaryMax": 116000,
+      "salaryCurrency": "USD",
+      "salaryPeriod": "yearly"
+    },
+    {
+      "id": 402,
+      "url": "https://jobicy.com/jobs/402-event-coordinator",
+      "jobTitle": "Event Coordinator",
+      "companyName": "Globex",
+      "jobGeo": "Anywhere",
+      "jobExcerpt": "Only an excerpt",
+      "pubDate": "2026-12-30T00:00:00+00:00"
+    }
+  ]
+}

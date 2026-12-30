@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: vacancy_collector
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      retries: 30
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: ecto://postgres:postgres@db/vacancy_collector
+      # For a local demo only. Generate your own for a real server.
+      SECRET_KEY_BASE: local-demo-key-local-demo-key-local-demo-key-local-demo-key-1234
+    ports:
+      - "127.0.0.1:4000:4000"
+
+volumes:
+  db:

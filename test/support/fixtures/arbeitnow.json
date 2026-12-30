@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "slug": "techniker-berlin-301",
+      "company_name": "Acme GmbH",
+      "title": "Techniker (m/w/d)",
+      "description": "&lt;div class=&quot;intro&quot;&gt;&lt;p&gt;R&amp;amp;D team&lt;/p&gt;&lt;/div&gt;",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/acme/techniker-berlin-301",
+      "tags": ["Engineering"],
+      "job_types": [],
+      "location": "Berlin",
+      "created_at": 1798592124
+    }
+  ],
+  "links": {"next": "https://www.arbeitnow.com/api/job-board-api?page=2"},
+  "meta": {"current_page": 1, "per_page": 300}
+}

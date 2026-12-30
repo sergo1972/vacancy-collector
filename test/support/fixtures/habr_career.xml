@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Вакансии — Хабр Карьера</title>
+    <description>Вакансии — Хабр Карьера</description>
+    <link>https://career.habr.com/vacancies/rss</link>
+    <language>ru</language>
+    <item>
+      <title>Требуется «Backend-разработчик (Elixir)» (Казань, от 200 000 до 260 000 ₽)</title>
+      <description>Компания «Ромашка» ищет хорошего специалиста на вакансию «Backend-разработчик (Elixir)». Казань (Россия). От 200 000 ₽ до 260 000 ₽. Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #Elixir, #PostgreSQL.</description>
+      <author>Ромашка</author>
+      <pubDate>Mon, 28 Dec 2026 11:29:47 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/1</link>
+      <guid>1</guid>
+      <image>https://example.com/logo.png</image>
+    </item>
+    <item>
+      <title>Требуется «Аналитик «под ключ» (ГИС)»</title>
+      <description>Компания «ИТ-компания «Василёк»» ищет хорошего специалиста на вакансию «Аналитик «под ключ» (ГИС)». Полный рабочий день.</description>
+      <author>ИТ-компания «Василёк»</author>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/2</link>
+      <guid>2</guid>
+    </item>
+    <item>
+      <title>Требуется «Инженер R&amp;D» (Ташкент, до 5 000 $)</title>
+      <description>Компания «Лютик» ищет хорошего специалиста на вакансию «Инженер R&amp;D».</description>
+      <author>Лютик</author>
+      <pubDate>не дата</pubDate>
+      <link>https://career.habr.com/vacancies/3</link>
+      <guid>3</guid>
+    </item>
+    <item>
+      <title>Требуется «Без компании»</title>
+      <description></description>
+      <author></author>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0300</pubDate>
+      <link>https://career.habr.com/vacancies/4</link>
+      <guid>4</guid>
+    </item>
+  </channel>
+</rss>

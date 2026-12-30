@@ -1,0 +1,36 @@
+[
+  {"last_updated": 1798589703, "legal": "Please link back to the URL on Remote OK."},
+  {
+    "slug": "remote-backend-engineer-acme-201",
+    "id": "201",
+    "epoch": 1798510814,
+    "date": "2026-12-29T02:20:14+00:00",
+    "company": "Acme",
+    "position": "Backend Engineer",
+    "tags": ["backend", "elixir"],
+    "description": "<h3>About</h3><p>Fast &amp; reliable</p>",
+    "location": "US Only",
+    "salary_min": 135000,
+    "salary_max": 165000,
+    "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-acme-201"
+  },
+  {
+    "id": "202",
+    "date": "2026-12-28T02:20:14+00:00",
+    "company": "Globex",
+    "position": "Support Agent",
+    "tags": [],
+    "description": "",
+    "location": "",
+    "salary_min": 26,
+    "salary_max": 32,
+    "url": "https://remoteOK.com/remote-jobs/202"
+  },
+  {
+    "id": "203",
+    "date": "2026-12-28T02:20:14+00:00",
+    "company": "Initech",
+    "position": "",
+    "url": "https://remoteOK.com/remote-jobs/203"
+  }
+]

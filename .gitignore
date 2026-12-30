@@ -1,0 +1,12 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/.elixir_ls/
+/.expert/
+/.lexical/
+erl_crash.dump
+*.ez
+*.beam
+vacancy_collector-*.tar
+.env
